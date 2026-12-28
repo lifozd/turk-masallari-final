@@ -1,0 +1,23 @@
+/* FINAL: Kitabın mevcut renkleri ve Georgia yazı karakteri korunur. */
+.analiz-kitap .sayfa-yuz { color: #1d3557; text-align: left; }
+.analiz-kitap h2 { margin: 0 0 8px; font-size: 24px; text-align: left; }
+.analiz-kitap h3 { font-size: 17px; margin: 15px 0 7px; }
+.analiz-kitap p { font-size: 13px; line-height: 1.45; margin: 4px 0 7px; }
+.analiz-kitap .bolum-etiketi { font-size: 10px; letter-spacing: 2px; color: #457b9d; font-weight: bold; }
+.ozet-sayi { display: flex; gap: 8px; margin: 9px 0; }
+.ozet-sayi span { flex: 1; border: 1px solid #a8dadc; padding: 6px; border-radius: 4px; font-size: 11px; }
+.ozet-sayi strong { display: block; font-size: 20px; }
+.analiz-satir { margin-bottom: 5px; }
+.analiz-etiket { display: flex; justify-content: space-between; gap: 4px; font-size: 11px; }
+.analiz-cubuk { background: #d5e8e1; height: 6px; border-radius: 3px; }
+.analiz-cubuk span { display: block; background: #457b9d; height: 100%; border-radius: 3px; }
+.analiz-kelimeler { display: flex; flex-wrap: wrap; gap: 4px; }
+.analiz-kelimeler span { color: #1d3557; background: #dcebe5; border-radius: 3px; padding: 3px 7px; font-size: 12px; }
+.analiz-kitap select { width: 100%; font: 13px Georgia, serif; padding: 5px; color: #1d3557; border: 1px solid #457b9d; border-radius: 4px; background: #fff; }
+.analiz-kitap button { font: 13px Georgia, serif; background: #1d3557; color: white; border: 0; border-radius: 4px; padding: 7px 10px; cursor: pointer; margin: 5px 0; }
+.analiz-kitap .api-kutu { border-top: 1px solid #a8dadc; padding-top: 8px; margin-top: 10px; }
+.analiz-kitap .api-kutu a { color: #457b9d; font-size: 12px; }
+#analizeGit { font-size: 13px; padding: 10px 14px; }
+
+.analiz-kitap .kelime-bulutu { width: 100%; height: auto; display: block; object-fit: contain; border: 1px solid #a8dadc; border-radius: 4px; background: #F1FAEE; }
+.analiz-kitap .bulut-aciklama { font-size: 10px; color: #457b9d; margin: 3px 0 4px; text-align: center; }
